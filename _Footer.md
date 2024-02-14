@@ -1,0 +1,1 @@
+Total DWT of all ships sailing to and from Sweden in 2019
